@@ -1,2 +1,2 @@
-# Proyecto-Codelco
-Esta pagina contiene informacion sobre Codelco, su grado de integracion vertical y determinantes de gobernanza
+# Proyecto Codelco
+Proyecto de Organización Industrial con simulación interactiva.
